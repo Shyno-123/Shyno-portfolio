@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Shyno Hanna Chacko — Computer Science student, aspiring technology professional, and data analytics enthusiast.">
+<title>Shyno Hanna Chacko | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#eef3ff;--muted:#aab6ce;--accent:#79e0c3;--accent2:#8ca8ff;--line:rgba(255,255,255,.11);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2c49 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}.links{display:flex;gap:23px;align-items:center;font-size:.9rem;color:var(--muted)}.links a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 11px}
+.hero{padding:100px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center;min-height:590px}
+.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.17em;font-size:.78rem}
+h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px}h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:670px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--line);transition:.2s}.primary{background:var(--accent);color:#08151a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.hero-card{background:linear-gradient(145deg,rgba(121,224,195,.13),rgba(140,168,255,.08));border:1px solid var(--line);border-radius:25px;padding:28px;box-shadow:0 24px 70px #0003}
+.monogram{width:78px;height:78px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0b1420;font-size:1.65rem;font-weight:900;margin-bottom:25px}
+.hero-card h3{margin:0 0 8px;font-size:1.25rem}.hero-card p{margin:0;color:var(--muted)}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.stat{padding:13px;border-radius:13px;background:#0c1425;border:1px solid var(--line)}.stat strong{display:block;color:var(--accent);font-size:1.35rem}.stat small{color:var(--muted)}
+section{padding:72px 0}.section-head{margin-bottom:30px}.kicker{color:var(--accent);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:6px 0}.section-head p{color:var(--muted);max-width:690px;margin:0}
+.about-grid,.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.panel p{color:var(--muted);margin:0}.highlight{color:var(--accent);font-weight:700}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{margin:0 0 13px;font-size:1.05rem}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{font-size:.82rem;color:#dce6fb;background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:270px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}.project h3{font-size:1.25rem;margin:0 0 7px}.project p{color:var(--muted);margin:12px 0}.project .tags{margin-top:auto;padding-top:16px}.project a{color:var(--accent);font-weight:700;font-size:.9rem}
+.timeline{display:grid;gap:16px}.timeline-item{display:grid;grid-template-columns:180px 1fr;gap:20px}.date{color:var(--accent);font-weight:750;font-size:.9rem;padding-top:3px}.timeline-item h3{margin:0 0 3px}.timeline-item .org{color:var(--muted);font-size:.92rem}.timeline-item p{color:var(--muted);margin:9px 0 0}
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.edu h3{margin:0 0 7px;font-size:1rem}.edu p{margin:0;color:var(--muted);font-size:.9rem}.edu strong{display:block;color:var(--accent);margin-top:12px}
+.cert-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cert{padding:15px 17px;border:1px solid var(--line);background:var(--panel);border-radius:13px;color:#dfe7f7}
+.leadership{display:grid;grid-template-columns:1fr 1fr;gap:18px}.leadership p{color:var(--muted);margin-bottom:0}
+.contact-box{background:linear-gradient(130deg,rgba(121,224,195,.13),rgba(140,168,255,.12));border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-box h2{margin:0 0 7px;font-size:2rem}.contact-box p{margin:0;color:var(--muted)}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:28px 0 38px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line);margin-top:70px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 50px;gap:30px}.hero-card{max-width:500px}.skills{grid-template-columns:1fr 1fr}.edu-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:620px){.wrap{width:min(100% - 30px,var(--max))}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#0d1528;padding:18px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.about-grid,.two-col,.project-grid,.skills,.cert-list,.leadership{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:3px}.hero{min-height:unset}.contact-box{padding:25px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">SH<span>.</span></a><div class="links" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div><button class="menu" id="menubtn" aria-label="Toggle navigation">☰</button></div></nav>
+<main>
+<header class="wrap hero" id="home">
+ <div><div class="eyebrow">Computer Science & Engineering · Aspiring Technology Professional</div>
+ <h1>Hi, I'm<br><em>Shyno Hanna</em><br>Chacko.</h1>
+ <p class="lead">I enjoy turning data into useful insights and building practical web applications. My work spans data analytics, visualization, and AI-powered application development.</p>
+ <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="Shyno_Hanna_Resume.pdf" download>Download résumé ↓</a></div>
+ </div>
+ <aside class="hero-card"><div class="monogram">SH</div><h3>Curious by nature. Driven to build.</h3><p>B.Tech Computer Science and Engineering student at University College of Engineering, Kariavattom.</p><div class="statrow"><div class="stat"><strong>2</strong><small>Featured projects</small></div><div class="stat"><strong>2027</strong><small>Expected graduation</small></div></div></aside>
+</header>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / About</div><h2>A little about me</h2><p>A foundation in computer science, with hands-on experience applying technology to real-world problems.</p></div>
+<div class="about-grid"><div class="panel"><p>I am a B.Tech Computer Science and Engineering student with a strong foundation in <span class="highlight">Python, C, SQL, data structures, and object-oriented programming</span>. I have hands-on experience in data analysis, data visualization, and web application development. I am seeking an entry-level technology role where I can contribute my technical and problem-solving skills while continuing to learn.</p></div><div class="panel"><p><strong>Areas I’m interested in</strong><br><br>Data analytics and visualization<br>AI-powered applications<br>Web development<br>Problem solving and continuous learning</p></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div class="kicker">02 / Toolkit</div><h2>Technical skills</h2><p>Tools and concepts I have worked with through coursework, projects, and training.</p></div>
+<div class="skills">
+<div class="card skill"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">SQL</span></div></div>
+<div class="card skill"><h3>Data analysis & visualization</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">EDA</span><span class="tag">Statistics</span><span class="tag">Linear Regression</span></div></div>
+<div class="card skill"><h3>Web development</h3><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">PWA</span></div></div>
+<div class="card skill"><h3>Core computer science</h3><div class="tags"><span class="tag">Data Structures</span><span class="tag">OOP</span><span class="tag">DBMS</span></div></div>
+<div class="card skill"><h3>Tools & platforms</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Gemini API</span><span class="tag">Twilio API</span></div></div>
+<div class="card skill"><h3>Languages</h3><div class="tags"><span class="tag">English</span><span class="tag">Malayalam</span><span class="tag">Tamil</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">03 / Selected work</div><h2>Projects</h2><p>Projects where I applied analysis, visualization, and application development skills.</p></div>
+<div class="project-grid">
+<article class="card project"><div class="project-top"><div><div class="kicker">Data analytics</div><h3>Retail Sales Data Analysis</h3></div><span>01</span></div><p>Analyzed 9,994 retail sales records using Python and Pandas to explore sales trends, profitability patterns, and business performance. Performed data preprocessing and exploratory analysis across categories, sub-categories, regions, and time periods, then created an interactive Power BI dashboard.</p><p>Identified top-performing categories and regions, as well as loss-making sub-categories, to highlight potential areas for business improvement.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Power BI</span><span class="tag">EDA</span></div><p><a href="https://github.com/Shyno-123/FUTURE_DS_01" target="_blank" rel="noopener">View project on GitHub ↗</a></p></article>
+<article class="card project"><div class="project-top"><div><div class="kicker">AI + web application</div><h3>MediScan AI</h3></div><span>02</span></div><p>Developed an AI-powered web application that interprets prescriptions and analyzes laboratory reports using multimodal AI (Gemini 2.5 Flash) to generate structured insights.</p><p>Built a responsive frontend with Next.js, React, and Tailwind CSS; implemented Progressive Web App support and localStorage for client-side data persistence. Integrated Twilio to deliver medication reminders.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Gemini API</span><span class="tag">Twilio</span><span class="tag">PWA</span></div></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">04 / Experience</div><h2>Experience & learning</h2><p>Practical exposure through internship training and virtual experience programs.</p></div>
+<div class="timeline">
+<div class="card timeline-item"><div class="date">September 2026</div><div><h3>Data Science Intern – Keltron Knowledge Centre (KSG)</h3><div class="org">Kerala State Electronics Development Corporation Ltd. · Thiruvananthapuram, Kerala</div><p>Completed a one-week internship covering Python for data science, NumPy, Pandas, Matplotlib, data cleaning, visualization, and statistics. Learned data science and AI fundamentals, applied linear regression, and completed a mini project.</p></div></div>
+<div class="card timeline-item"><div class="date">Virtual</div><div><h3>Virtual Experience Programs – Deloitte Australia (Forage)</h3><div class="org">Data Analytics, Cybersecurity, and Technology</div><p>Built Tableau dashboards and performed business-data analysis; analyzed web server logs to investigate potential security threats; and developed dashboard concepts and technology proposals for simulated client scenarios.</p></div></div>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div class="kicker">05 / Education</div><h2>Education</h2></div>
+<div class="edu-grid">
+<div class="card edu"><h3>B.Tech – Computer Science and Engineering</h3><p>University College of Engineering, Kariavattom<br>University of Kerala · Thiruvananthapuram</p><strong>CGPA: 7.68 · 2027</strong></div>
+<div class="card edu"><h3>Higher Secondary Education (HSE)</h3><p>St. Behanan’s HSS, Vennikulam<br>Kerala</p><strong>96.1%</strong></div>
+<div class="card edu"><h3>SSLC</h3><p>Government High School, Kallooppara<br>Kerala</p><strong>100%</strong></div>
+</div></div></section>
+<section id="certifications"><div class="wrap"><div class="section-head"><div class="kicker">06 / Learning</div><h2>Certifications</h2></div>
+<div class="cert-list"><div class="cert">Python for Data Science – Infosys Springboard</div><div class="cert">Data Analysis in Python – Infosys Springboard</div><div class="cert">Python Programming Foundation – Infosys Springboard</div><div class="cert">Machine Learning Camp (Python ML) – ICFOSS</div><div class="cert">Internship Completion Certificate – Keltron Knowledge Services Group (Sep 2026)</div></div></div></section>
+<section id="leadership"><div class="wrap"><div class="section-head"><div class="kicker">07 / Beyond academics</div><h2>Leadership & recognition</h2></div>
+<div class="leadership"><div class="card"><h3>Women Innovation Lead – LEGACY IEDC, UCEK</h3><div class="org">2025 · Innovation and Entrepreneurship Development Centre, Kariavattom</div><p>Supported student innovation and entrepreneurship activities and helped coordinate technical and entrepreneurship events, including CYBERNETIX, LEAP 2025, INCEPTION, and SkillUp.</p></div><div class="card"><h3>Recognition & volunteering</h3><p><strong>Recognition:</strong> Certificate of Recognition, Kerala Startup Mission (KSUM).</p><p><strong>Volunteering:</strong> NSS Volunteer; Code Forge Hackathon; Hult Prize UCEK Yathra 2025.</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box"><div><div class="kicker">08 / Get in touch</div><h2>Let’s connect.</h2><p>Open to entry-level opportunities, collaboration, and learning.</p></div><div class="contact-links"><a class="btn primary" href="mailto:shynohanna@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/shyno-hanna" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/Shyno-123" target="_blank" rel="noopener">GitHub ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Shyno Hanna Chacko</span><span>Designed to showcase learning, projects & growth.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menubtn'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
